@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보처리방침 · 콕핏 Cokfit</title>
+<meta name="description" content="콕핏(Cokfit) 개인정보 처리방침.">
+<meta name="theme-color" content="#0B6E4F">
+<meta property="og:title" content="개인정보처리방침 · 콕핏 Cokfit">
+<meta property="og:description" content="콕핏(Cokfit) 개인정보 처리방침.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --green: #0B6E4F;
+  --green-dark: #07543C;
+  --green-soft: #E7F3EE;
+  --lime: #C9F27B;
+  --ink: #17201C;
+  --ink-2: #3D4A44;
+  --muted: #64716B;
+  --line: #DCE5E0;
+  --bg: #F4F7F5;
+  --card: #FFFFFF;
+  --radius: 16px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--green); text-underline-offset: 3px; }
+a:hover { color: var(--green-dark); }
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: saturate(150%) blur(10px);
+  -webkit-backdrop-filter: saturate(150%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  max-width: 1080px; margin: 0 auto; padding: 12px 20px;
+  display: flex; align-items: center; gap: 16px; justify-content: space-between;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 18px; letter-spacing: -.02em; }
+.brand .logo-mark { width: 34px; height: 34px; border-radius: 9px; display: block; }
+.brand small { font-weight: 600; color: var(--muted); font-size: 12px; letter-spacing: .02em; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.nav-link {
+  text-decoration: none; color: var(--ink-2); font-weight: 600; font-size: 14px;
+  padding: 8px 12px; border-radius: 10px; white-space: nowrap;
+}
+.nav-link:hover { background: var(--green-soft); color: var(--green-dark); }
+.nav-link.active { background: var(--green); color: #fff; }
+main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 56px; }
+.hero {
+  background: linear-gradient(160deg, #0B6E4F 0%, #07543C 100%);
+  color: #fff; border-radius: 22px; padding: 36px 32px; margin-bottom: 22px;
+  position: relative; overflow: hidden;
+}
+.hero::after {
+  content: ""; position: absolute; right: -70px; top: -90px; width: 260px; height: 260px;
+  border-radius: 50%; background: radial-gradient(circle, rgba(201,242,123,.32), rgba(201,242,123,0) 68%);
+}
+.hero .eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--lime); margin-bottom: 8px; }
+.hero h1 { margin: 0 0 10px; font-size: clamp(26px, 5vw, 38px); line-height: 1.25; letter-spacing: -.03em; font-weight: 800; position: relative; z-index: 1; }
+.hero p { margin: 0; color: rgba(255,255,255,.86); max-width: 60ch; font-size: 15.5px; position: relative; z-index: 1; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; position: relative; z-index: 1; }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22);
+  padding: 5px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; color: #fff;
+}
+.doc-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: start; }
+@media (min-width: 980px) {
+  .doc-layout { grid-template-columns: 250px minmax(0, 1fr); }
+  .doc-aside { position: sticky; top: 84px; }
+}
+.doc-aside { display: flex; flex-direction: column; gap: 12px; }
+.return-link {
+  display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+  font-size: 13.5px; font-weight: 600; color: var(--ink-2); padding: 10px 14px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+}
+.return-link:hover { border-color: var(--green); color: var(--green-dark); }
+.toc {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 12px 14px; font-size: 13.5px;
+}
+.toc summary { cursor: pointer; font-weight: 700; color: var(--ink); padding: 2px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: "\25BE"; color: var(--muted); }
+.toc[open] summary::after { content: "\25B4"; }
+.toc ol { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 2px; max-height: 62vh; overflow: auto; }
+.toc a { display: block; text-decoration: none; color: var(--ink-2); padding: 5px 8px; border-radius: 8px; line-height: 1.45; }
+.toc a:hover { background: var(--green-soft); color: var(--green-dark); }
+.doc {
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+  padding: clamp(22px, 4vw, 44px); box-shadow: 0 1px 2px rgba(11,60,45,.04);
+}
+.doc-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13.5px; color: var(--muted); padding-bottom: 16px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+.doc-meta strong { color: var(--ink-2); font-weight: 600; }
+.draft-banner {
+  margin: 18px 0 4px; padding: 12px 16px; border-radius: 12px;
+  background: #FFF8E6; border: 1px solid #F0DFAC; color: #6B5210; font-size: 13.5px; line-height: 1.65;
+}
+.doc-intro { font-size: 16.5px; color: var(--ink-2); }
+.doc h2.article-title {
+  font-size: clamp(19px, 2.6vw, 22px); line-height: 1.4; letter-spacing: -.02em; font-weight: 800;
+  margin: 0 0 12px; padding-left: 14px; border-left: 4px solid var(--green); scroll-margin-top: 84px;
+}
+.article { padding: 28px 0 6px; border-top: 1px solid var(--line); margin-top: 24px; }
+.article.doc-head { border-top: 0; margin-top: 0; padding: 14px 0 4px; }
+.doc-head > p:first-child { font-size: 16.5px; color: var(--ink-2); }
+.doc h3 { font-size: 16.5px; font-weight: 700; margin: 26px 0 8px; color: var(--green-dark); letter-spacing: -.01em; scroll-margin-top: 84px; }
+.doc h4 { font-size: 15px; font-weight: 700; margin: 20px 0 6px; color: var(--ink-2); }
+.doc p { margin: 0 0 12px; }
+.doc strong { font-weight: 700; color: var(--ink); }
+.doc ol, .doc ul { margin: 0 0 14px; padding-left: 1.35em; }
+.doc li { margin: 5px 0; }
+.doc li > ol, .doc li > ul { margin: 5px 0 4px; }
+.doc li::marker { color: var(--green); font-weight: 600; }
+.doc code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; background: var(--green-soft); color: var(--green-dark); padding: 2px 6px; border-radius: 6px; }
+.todo {
+  background: #FFF3D6; color: #76560A; border: 1px dashed #E2C77A; border-radius: 6px;
+  padding: 1px 5px; font-size: .95em; font-weight: 600;
+}
+hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+blockquote.note {
+  margin: 16px 0; padding: 14px 18px; background: var(--green-soft);
+  border-left: 4px solid var(--green); border-radius: 0 12px 12px 0; color: var(--ink-2); font-size: 14.5px;
+}
+.table-wrap { margin: 12px 0 18px; border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; background: #fff; }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 13.8px; line-height: 1.6; }
+thead th { background: var(--green-soft); color: var(--green-dark); text-align: left; font-weight: 700; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+tbody td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) td { background: #FAFCFB; }
+.doc-footer-actions { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 11px 16px; border-radius: 12px; text-decoration: none; font-size: 14px; font-weight: 700; }
+.btn-primary { background: var(--green); color: #fff; }
+.btn-primary:hover { background: var(--green-dark); color: #fff; }
+.btn-ghost { background: #fff; color: var(--green-dark); border: 1px solid var(--line); }
+.btn-ghost:hover { border-color: var(--green); }
+.home-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 760px) { .home-grid { grid-template-columns: 1fr 1fr; } }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px;
+  display: flex; flex-direction: column; gap: 10px; transition: border-color .15s, transform .15s;
+}
+.card:hover { border-color: var(--green); }
+.card h2 { margin: 0; font-size: 21px; letter-spacing: -.02em; font-weight: 800; color: var(--ink); }
+.card p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+.card .go { margin-top: auto; padding-top: 8px; font-weight: 700; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; color: var(--green); }
+.facts { display: grid; gap: 8px; margin: 6px 0 0; padding: 0; list-style: none; }
+.facts li { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--ink-2); }
+.facts li::before { content: ""; flex: none; width: 7px; height: 7px; margin-top: 9px; border-radius: 50%; background: var(--green); }
+.info-block { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px 26px; margin-top: 16px; }
+.info-block h2 { margin: 0 0 8px; font-size: 18px; letter-spacing: -.02em; }
+.info-block p { margin: 0 0 6px; font-size: 14.5px; color: var(--ink-2); }
+.info-block ul { margin: 6px 0 0; padding-left: 1.2em; color: var(--ink-2); font-size: 14.5px; }
+.email-link { font-weight: 700; word-break: break-all; }
+.site-footer { border-top: 1px solid var(--line); background: #fff; }
+.footer-inner { max-width: 1080px; margin: 0 auto; padding: 22px 20px 30px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; justify-content: space-between; font-size: 13px; color: var(--muted); }
+.footer-inner a { color: var(--muted); text-decoration: none; }
+.footer-inner a:hover { color: var(--green-dark); }
+.footer-links { display: flex; gap: 14px; flex-wrap: wrap; }
+@media (max-width: 640px) {
+  body { font-size: 15.5px; line-height: 1.72; }
+  .header-inner { padding: 10px 14px; gap: 8px; }
+  .brand small { display: none; }
+  main { padding: 18px 14px 40px; }
+  .hero { padding: 26px 20px; border-radius: 18px; }
+  .doc { border-radius: 16px; }
+  .nav-link { font-size: 13px; padding: 7px 9px; }
+  .table-wrap { margin-left: -4px; margin-right: -4px; }
+}
+@media print {
+  .site-header, .site-footer, .doc-aside, .doc-footer-actions { display: none !important; }
+  body { background: #fff; }
+  main { padding: 0; max-width: none; }
+  .doc { border: 0; box-shadow: none; padding: 0; }
+  .doc-layout { display: block; }
+  a { color: inherit; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="콕핏 Cokfit 홈"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <rect width="64" height="64" rx="16" fill="#0B6E4F"/>
+  <g transform="rotate(-28 32 32)">
+    <path d="M14 30 L44 30 L52 32 L44 34 L14 34 Z" fill="#ffffff"/>
+    <circle cx="47" cy="32" r="5" fill="#C9F27B"/>
+    <path d="M18 36 L40 36 L34 42 L22 42 Z" fill="#ffffff" opacity=".85"/>
+  </g>
+</svg><span class="brand-text">콕핏 <small>Cokfit</small></span></a>
+    <nav aria-label="주요 문서"><a class="nav-link" href="index.html">홈</a><a class="nav-link" href="terms.html">이용약관</a><a class="nav-link active" href="privacy.html" aria-current="page">개인정보처리방침</a></nav>
+  </div>
+</header>
+<main>
+<div class="doc-layout">
+  <aside class="doc-aside">
+    <a class="return-link" href="index.html">← 홈으로</a>
+    <details class="toc" open><summary>목차</summary><ol><li><a href="#sec-1">제1조 (개인정보의 처리 목적)</a></li><li><a href="#sec-2">제2조 (처리하는 개인정보의 항목, 수집 방법 및 보유 기간)</a></li><li><a href="#sec-3">제3조 (개인정보의 제3자 제공)</a></li><li><a href="#sec-4">제4조 (개인정보 처리의 위탁)</a></li><li><a href="#sec-5">제5조 (개인정보의 국외 이전)</a></li><li><a href="#sec-6">제6조 (개인정보의 파기 절차 및 방법)</a></li><li><a href="#sec-7">제7조 (정보주체의 권리·의무 및 행사 방법)</a></li><li><a href="#sec-8">제8조 (개인정보의 안전성 확보 조치)</a></li><li><a href="#sec-9">제9조 (개인위치정보 — 1차 출시 미적용)</a></li><li><a href="#sec-10">제10조 (만 19세 미만 아동·청소년의 개인정보)</a></li><li><a href="#sec-11">제11조 (자동화된 결정에 관한 사항)</a></li><li><a href="#sec-12">제12조 (개인정보 보호책임자)</a></li><li><a href="#sec-13">제13조 (정보주체의 권익침해에 대한 구제방법)</a></li><li><a href="#sec-14">제14조 (개인정보 처리방침의 변경)</a></li><li><a href="#sec-15">제15조 (적용 범위 및 기타)</a></li></ol></details>
+  </aside>
+  <article class="doc">
+    <div class="doc-meta">
+      <span><strong>문서</strong> 콕핏 개인정보 처리방침</span>
+      <span><strong>버전</strong> 0.1-draft (2026-12-18, 1차 출시 기준)</span>
+      <span><strong>시행일</strong> <span class="todo">[시행일]</span></span>
+    </div>
+    <div class="draft-banner">법률 검토 전 초안입니다. 1차 출시 기준(비사업자 개인 개발자 · 휴대폰 본인인증 없음 · 위치정보 미수집)으로 작성되었으며, 출시 전 법률 검토를 거쳐 확정됩니다. <span class="todo">[ ]</span>로 표시한 부분은 운영자가 확정해 채웁니다.</div>
+    <section class="article doc-head" id="sec-intro"><p>콕핏(이하 &quot;서비스&quot;)은 배드민턴 복식 파트너를 찾고 함께 칠 약속을 잡을 수 있도록 돕는 운동 파트너 매칭 서비스입니다. 운영자 <span class="todo">[운영자/상호명]</span>(이하 &quot;운영자&quot;)은 「개인정보 보호법」 제30조 등 관련 법령에 따라 정보주체의 개인정보를 보호하고, 개인정보의 처리에 관한 사항을 다음과 같이 공개합니다. 1차 출시에서는 위치정보를 수집하지 않아 「위치정보의 보호 및 이용 등에 관한 법률」(이하 &quot;위치정보법&quot;)상 개인위치정보 처리 조항이 적용되지 않습니다(제9조).</p><p><strong>운영자 정보</strong></p><ul><li>상호/명칭: <span class="todo">[운영자/상호명]</span> (1차 출시: 비사업자 개인 개발자)</li><li>대표자: <span class="todo">[대표자]</span></li><li>사업자등록번호: 1차 출시 해당 없음(사업자 등록 후 기재)</li><li>주소: <span class="todo">[주소]</span></li><li>연락처: <span class="todo">[연락처]</span> / 이메일 <code>kokfit.official@gmail.com</code></li><li>개인정보 보호책임자: <span class="todo">[성명/직책]</span>, 이메일 <code>kokfit.official@gmail.com</code>, <span class="todo">[전화번호]</span></li></ul><p><strong>시행일:</strong> <span class="todo">[시행일]</span> / <strong>버전:</strong> 0.1-draft (2026-12-18, 1차 출시 기준)</p><p><strong>한눈에 보기</strong></p><ul><li><strong>1차 출시에서는 휴대폰 본인인증(포트원 PASS)을 하지 않습니다.</strong> 이름·전화번호·주민등록번호·본인인증 CI/DI는 물론, 본인인증 결과(DI 해시 포함)도 저장하지 않습니다. 카카오·Apple·Google 소셜 로그인으로 가입하고, 회원이 만 19세 이상 확인과 <strong>출생연도·성별을 직접 입력</strong>합니다.</li><li><strong>1차 출시에서는 위치 권한을 요청하지 않으며, 위치정보를 일체 수집하지 않습니다.</strong> 도착 체크인 기능을 제공하지 않고, 백그라운드 위치·상시 추적도 없습니다.</li><li>쿠키·광고 식별자·분석 SDK 등 추적 도구를 사용하지 않습니다.</li><li>회원은 마이페이지 → 계정 삭제로 언제든 즉시 탈퇴할 수 있으며, 카드는 바로 사라지고 남은 정보는 30일 안에 완전히 삭제됩니다.</li><li>문의·열람·정정·삭제·처리 정지 요청: <code>kokfit.official@gmail.com</code> 또는 마이페이지 → 문의하기</li></ul><hr></section><section class="article" id="sec-1"><h2 class="article-title">제1조 (개인정보의 처리 목적)</h2><p>운영자는 다음 목적을 위해 개인정보를 처리합니다. 처리한 개인정보는 아래 목적 외의 용도로 이용하지 않으며, 목적이 변경되는 경우 관련 법령에 따른 조치를 합니다.</p><ol><li><strong>회원 가입 및 연령 확인:</strong> 만 19세 이상 여부 확인, 소셜 로그인 계정 확인, 1인 1계정(소셜 계정 기준) 관리</li><li><strong>파트너 카드 생성·관리 및 탐색·추천:</strong> 종목·급수·지역·시간대·연령대·목표 대회가 맞는 배드민턴 파트너 추천과 궁합 점수 계산</li><li><strong>매칭 및 의사소통:</strong> 콕/패스, 양방향 매칭, 1:1 채팅</li><li><strong>트라이얼 약속 관리:</strong> 약속 제안·확정·취소·완료, 장소 검색·표시, 노쇼 신고·운영자 확인·확정 (1차 출시에서는 도착 체크인·위치 확인을 제공하지 않습니다)</li><li><strong>신뢰·안전 관리:</strong> 트라이얼 평가·매너 점수 집계, 신고 접수·검토, 자동 이용 제한(제재) 집행, 차단</li><li><strong>알림 발송:</strong> 매칭·메시지·트라이얼 리마인드·평가 요청·인증 결과·제재 안내 등 앱 알림 및 푸시 알림(이용자가 동의한 광고성 정보 포함)</li><li><strong>대회 전적 인증(선택):</strong> 대회 참가·입상 자료 검토 및 인증 배지 부여</li><li><strong>문의·이의 신청 처리 및 고충 해결</strong></li><li><strong>서비스 안정성·보안 확보 및 통계:</strong> 오류 대응, 부정 이용 방지, 서비스 개선을 위한 통계 분석(개인을 식별할 수 없는 형태)</li></ol></section><section class="article" id="sec-2"><h2 class="article-title">제2조 (처리하는 개인정보의 항목, 수집 방법 및 보유 기간)</h2><p>운영자는 서비스 제공에 필요한 최소한의 개인정보만 수집합니다.</p><h3>1) 회원 가입·소셜 로그인·계정</h3><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">처리 항목</th><th scope="col">수집 방법</th><th scope="col">처리 목적</th><th scope="col">보유 기간</th></tr></thead><tbody><tr><td>소셜 로그인</td><td>카카오·Apple·Google 로그인 제공자가 전달하는 계정 식별자, 이메일, 이름·프로필 이미지 등 제공자가 제공하고 이용자가 동의한 범위의 정보(Supabase Auth에 저장)</td><td>이용자가 카카오·Apple·Google 로그인을 선택할 때 해당 제공자로부터 전달</td><td>로그인·계정 식별 및 관리</td><td>회원 탈퇴 후 30일 이내 삭제(로그인 차단을 위한 소프트 삭제 후 완전 삭제)</td></tr><tr><td>연령 확인·출생연도·성별</td><td>출생연도, 성별 (만 19세 이상 여부는 가입 시 출생연도로 검증하며, 만 19세 미만이 되는 출생연도는 저장되지 않음)</td><td>이용자가 가입 시 직접 입력·확인 (1차 출시에서는 휴대폰 본인인증을 하지 않음)</td><td>만 19세 이상 확인, 성별에 맞는 종목(남복·여복·혼복) 제공, 연령대 표시</td><td>회원 탈퇴 시까지. 탈퇴 시 즉시 삭제</td></tr><tr><td>계정 상태·동의 기록</td><td>계정 상태(활성·경고·정지·영구정지·탈퇴), 정지 기간·사유, 카드 노출 중지 여부, 새 카드 보내기 제한 기간, 노쇼 누적 횟수, 약관·개인정보 수집·이용 동의 시각, 마케팅 수신 동의 여부·시각, 온보딩 완료 여부, 기본 탐색 범위, 최근 접속 시각, 가입 시각, 탈퇴 요청 시각</td><td>서비스 이용 과정에서 생성·기록</td><td>회원 관리, 약관 동의 확인, 제재 집행·해제, 활동성 반영</td><td>회원 탈퇴 후 30일 이내 삭제(일부 항목은 탈퇴 시 즉시 삭제)</td></tr></tbody></table></div><p><strong>저장하지 않는 정보(1차 출시):</strong> 이름, 휴대폰 번호, 주민등록번호, 본인인증 CI, DI 원문 및 DI 해시는 저장하지 않습니다. 1차 출시에서는 휴대폰 본인인증(포트원 PASS)을 이용하지 않으므로, 포트원과 인증기관(다날·NHN KCP 등)에 인증 정보를 전달하지 않습니다. 추후 사업자 등록 후 본인인증을 도입하게 되면 별도 동의를 받고 이 방침을 개정해 안내합니다.</p><p><strong>프로필 사진:</strong> 현재 프로필 사진 업로드 기능은 없으며, 사진을 수집하지 않습니다(데이터베이스에 <code>photo_url</code> 항목은 있으나 앱에서 저장하지 않음). 향후 도입 시 사전 고지와 동의를 받습니다.</p><h3>2) 파트너 카드 및 매칭 정보</h3><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">처리 항목</th><th scope="col">수집 방법</th><th scope="col">처리 목적</th><th scope="col">보유 기간</th></tr></thead><tbody><tr><td>파트너 카드</td><td>닉네임(2~12자), 자기소개(선택, 200자 이내), 성별(회원 입력, 카드 화면에 표시하지 않음), 출생연도(회원 입력, 카드에는 연령대로 표시)</td><td>이용자가 온보딩에서 입력(닉네임·자기소개·출생연도·성별)</td><td>파트너 카드 생성, 탐색·연령대 필터, 매칭</td><td>회원 탈퇴 시 즉시 삭제·비공개 처리 후 30일 이내 완전 삭제</td></tr><tr><td>종목·급수</td><td>종목(남복·여복·혼복), 종목별 급수(왕초심~자강 8단계), 급수 기준 시·도, 포지션(전위·후위·올라운드, 혼복 제외), 플레이 스타일(공격·수비·랠리·밸런스), 승급 대회 여부, 대회 전적 인증 여부</td><td>이용자 입력, 전적 인증 승인 시 서버가 인증 여부 표시</td><td>급수·종목 궁합 계산, 탐색 필터</td><td>회원 탈퇴 시 즉시 삭제</td></tr><tr><td>활동 지역</td><td>시·도, 시·군·구, 행정동 이름, 자주 가는 체육관 이름(선택, 최대 3곳)</td><td>이용자 선택</td><td>지역 기반 탐색·궁합(좌표는 사용하지 않음)</td><td>회원 탈퇴 시 즉시 삭제</td></tr><tr><td>가능 시간대</td><td>평일 낮·평일 저녁·주말 오전·주말 오후 중 선택</td><td>이용자 선택</td><td>시간대 궁합·탐색 필터</td><td>회원 탈퇴 시 즉시 삭제</td></tr><tr><td>목표 대회(선택)</td><td>대회명, 종목, 대회 월, 접수 마감일, 개최 시·도·시·군·구, 대회장(선택), 승급 대회 여부</td><td>이용자 입력</td><td>같은 대회 목표 파트너 탐색, 대회 임박 알림</td><td>회원 탈퇴 시 즉시 삭제</td></tr><tr><td>스와이프·매칭</td><td>보낸 콕/패스 기록(대상 회원, 행동, 시각), 매칭 상대·상태·시각</td><td>서비스 이용 과정에서 생성</td><td>매칭, 중복 노출 방지</td><td>회원 탈퇴 후 30일 이내 삭제(상대 회원이 탈퇴하는 경우에도 동일)</td></tr></tbody></table></div><p><strong>다른 회원에게 보이는 정보:</strong> 닉네임, 연령대, 성별은 표시하지 않음, 종목·급수·포지션·플레이 스타일·기준 지역·인증 배지, 활동 지역(시·도·시·군·구·행정동 이름, 자주 가는 체육관 이름), 가능한 시간대, 목표 대회, 자기소개, 받은 평가 3건 이상일 때 매너 점수·평가 수, 최근 접속 시각(활동성·궁합 계산에 사용). 성별·출생연도는 탐색·연령대 계산을 위해 시스템에서 처리되며 카드 화면에는 성별·정확한 생년이 표시되지 않습니다.</p><h3>3) 채팅·트라이얼 약속·평가·신고</h3><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">처리 항목</th><th scope="col">수집 방법</th><th scope="col">처리 목적</th><th scope="col">보유 기간</th></tr></thead><tbody><tr><td>1:1 채팅</td><td>매칭 ID, 보낸 사람, 메시지 내용(텍스트만, 1회 500자 이내), 보낸 시각, 읽음 시각</td><td>이용자 입력</td><td>매칭된 회원 간 대화</td><td>회원 탈퇴 후 30일 이내 삭제(채팅 상대 또는 본인이 탈퇴하면 해당 매칭·대화는 탈퇴일부터 30일 안에 삭제)</td></tr><tr><td>트라이얼 약속</td><td>매칭 ID, 제안자, 날짜, 시작 시각, 진행 시간(60~240분), 체육관 이름, 종목, 코트비 분담 방식(반반·각자·제안자 부담), 약속 상태, 제안·변경 시각, <strong>약속 장소 정보</strong>(체육관 이름·주소·좌표 — 회원의 위치정보가 아닌 장소 정보)</td><td>이용자 입력(장소 검색 시 카카오 장소 검색 결과로 주소·좌표 포함)</td><td>약속 제안·확정·취소·완료, 장소 표시</td><td>회원 탈퇴 후 30일 이내 삭제(진행 중 약속은 탈퇴 즉시 취소)</td></tr><tr><td>개인위치정보</td><td><strong>1차 출시에서는 수집하지 않음(해당 없음)</strong> — 위치 권한을 요청하지 않고 위치 좌표·도착 체크인 기록을 저장하지 않습니다</td><td>해당 없음</td><td>해당 없음</td><td>해당 없음(제9조)</td></tr><tr><td>평가·후기</td><td>평가한 약속, 평가자, 평가 대상, 매너 태그(최대 2개)·플레이 태그(최대 2개, 상대에게 비공개), 노쇼 여부, 작성 시각, 받는 사람의 매너 점수·평가 건수(집계값)</td><td>트라이얼 후 이용자 입력</td><td>매너 점수 집계, 신뢰도 표시</td><td>회원 탈퇴 후 30일 이내 삭제</td></tr><tr><td>노쇼 신고·판정</td><td>약속 ID, 신고자, 대상, 판정 상태(확정·운영 확인 대기·기각), 사유·신고 내용, 신고·처리 시각</td><td>이용자 신고 및 운영자 확인</td><td>노쇼 확정, 3회 누적 시 새 카드 보내기 제한</td><td>회원 탈퇴 후 30일 이내 삭제</td></tr><tr><td>신고</td><td>신고자, 신고 대상, 신고 대상 메시지(해당 시), 신고 종류(8종), 신고 내용(선택, 500자 이내), 처리 상태, 신고 시각</td><td>이용자 입력</td><td>신고 처리·검토, 자동 제재</td><td>회원 탈퇴 후 30일 이내 삭제</td></tr><tr><td>차단</td><td>차단한 회원, 차단된 회원, 차단 시각</td><td>이용자 입력</td><td>차단 기능(카드·채팅 노출 제한)</td><td>회원 탈퇴 후 30일 이내 삭제(차단 해제 시 즉시 삭제)</td></tr><tr><td>제재 기록</td><td>대상 회원, 조치 종류(경고·1일/7일/30일 정지·영구 정지·새 카드 보내기 제한·카드 숨김·해제), 사유, 해제 시각, 자동/운영자 조치 구분, 시각</td><td>신고·노쇼 처리 결과로 자동 생성 또는 운영자 기록</td><td>이용 제한 집행·해제·이의 처리</td><td>회원 탈퇴 후 30일 이내 삭제</td></tr></tbody></table></div><h3>4) 대회 전적 인증(선택)</h3><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">처리 항목</th><th scope="col">수집 방법</th><th scope="col">처리 목적</th><th scope="col">보유 기간</th></tr></thead><tbody><tr><td>전적 인증 신청</td><td>대회명, 종목, 급수, 결과(우승·준우승·3위·출전), 참가팀 수(선택), 증빙 이미지 최대 3장(대진표·결과 화면 캡처), 검토 상태, 반려 사유, 신청 시각</td><td>이용자가 직접 입력·사진 선택(기기 사진 접근 권한)</td><td>대회 전적 확인, 인증 배지 부여</td><td>회원 탈퇴 시까지(탈퇴 시 신청 기록 삭제 및 증빙 이미지 삭제)</td></tr></tbody></table></div><p>증빙 이미지는 비공개 저장소(Supabase Storage <code>verifications</code> 버킷)에 보관하며, 본인과 운영자(검토 목적)만 확인합니다. 상대 회원에게는 인증 배지 표시 여부만 보이고 이미지는 보이지 않습니다.</p><h3>5) 알림·기기 정보</h3><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">처리 항목</th><th scope="col">수집 방법</th><th scope="col">처리 목적</th><th scope="col">보유 기간</th></tr></thead><tbody><tr><td>알림 센터</td><td>알림 종류, 제목, 본문, 연결 링크, 중복 방지 키, 생성 시각, 읽음 시각, 푸시 발송 시각</td><td>서비스 이벤트 발생 시 자동 생성</td><td>앱 내 알림 표시</td><td><strong>90일</strong> (이후 자동 삭제). 회원 탈퇴 시 즉시 삭제</td></tr><tr><td>알림 설정</td><td>매칭·메시지 알림, 트라이얼 리마인드, 마케팅·소식 수신(선택 동의), 야간(22:00~08:00) 방해 금지, 마케팅 동의 시각, 변경 시각</td><td>이용자 설정</td><td>알림 종류·시간대 선택, 광고성 정보 수신 동의 관리</td><td>회원 탈퇴 시 즉시 삭제</td></tr><tr><td>기기 토큰</td><td>Expo 푸시 토큰, 플랫폼(Android·iOS), 갱신 시각</td><td>앱이 알림 권한을 허용한 기기에서 자동 등록</td><td>푸시 알림 발송</td><td>회원 탈퇴 시 즉시 삭제, 무효 토큰은 발송 실패 시 삭제</td></tr></tbody></table></div><h3>6) 문의·이의 신청</h3><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">처리 항목</th><th scope="col">수집 방법</th><th scope="col">처리 목적</th><th scope="col">보유 기간</th></tr></thead><tbody><tr><td>이메일 문의</td><td>보낸 사람 이메일 주소, 메일 제목·본문, 첨부 자료(이용자가 보낸 경우), 답변 기록</td><td>이용자가 <code>kokfit.official@gmail.com</code> 또는 마이페이지 → 문의하기로 발송</td><td>문의·이의 신청 처리, 답변</td><td>처리 완료 후 <span class="todo">[보유 기간 확정 — 예: 3년, 법률 검토 후]</span></td></tr></tbody></table></div><blockquote class="note">문의 메일은 운영자의 이메일 서비스(Gmail)에 보관되며, 문의 처리 목적으로만 이용합니다. 문의 과정에서 주민등록번호·비밀번호·인증번호 등은 요구하지 않습니다.</blockquote><h3>7) 자동으로 생성·수집되는 정보</h3><div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">처리 항목</th><th scope="col">수집 방법</th><th scope="col">처리 목적</th><th scope="col">보유 기간</th></tr></thead><tbody><tr><td>접속·이용 기록</td><td>최근 접속 시각, 가입·탈퇴 시각, 서비스 이용 시각</td><td>서비스 이용 과정에서 자동 생성</td><td>활동성 반영, 보안, 부정 이용 방지</td><td>회원 탈퇴 후 30일 이내 삭제</td></tr><tr><td>서버·인프라 로그</td><td>접속 IP 주소, 접속 시각, 요청 기록, 기기·앱 정보, 오류 로그가 인프라 사업자(Supabase 등)의 서버 로그에 자동으로 생성될 수 있음 <span class="todo">[Supabase 로그 설정·보관 기간 확인 필요]</span></td><td>서비스 접속 시 자동 생성</td><td>서비스 보안·장애 대응</td><td><span class="todo">[인프라 로그 보관 기간 확인 후 기재]</span></td></tr><tr><td>기기 저장 정보</td><td>로그인 세션(토큰)을 기기 저장소(AsyncStorage)에 보관. 쿠키·광고 식별자·분석 SDK는 사용하지 않음</td><td>앱 실행·로그인 시</td><td>로그인 상태 유지</td><td>로그아웃·앱 삭제·회원 탈퇴 시 삭제</td></tr></tbody></table></div></section><section class="article" id="sec-3"><h2 class="article-title">제3조 (개인정보의 제3자 제공)</h2><ol><li>운영자는 정보주체의 개인정보를 제1조에서 밝힌 범위 안에서만 처리하며, 다음 각 호의 어느 하나에 해당하는 경우를 제외하고는 제3자에게 제공하지 않습니다.<ul><li>정보주체가 사전에 동의한 경우</li><li>다른 법률에 특별한 규정이 있거나 법령상 의무를 준수하기 위해 불가피한 경우</li><li>수사기관·법원 등이 법령에 따라 요청한 경우</li></ul></li><li>서비스 안에서 다른 회원에게 표시되는 정보(파트너 카드, 채팅 메시지, 매칭·약속 정보 등)는 서비스 제공을 위한 것으로, 제3자 제공이 아닙니다. 표시 범위는 제2조에 기재한 바와 같습니다.</li><li>1차 출시에서는 위치정보를 수집하지 않으며, 위치정보를 제3자에게 제공하지 않습니다(제9조).</li></ol></section><section class="article" id="sec-4"><h2 class="article-title">제4조 (개인정보 처리의 위탁)</h2><p>운영자는 원활한 서비스 제공을 위해 다음과 같이 개인정보 처리 업무를 외부에 위탁하고 있습니다. 운영자는 위탁계약 체결 시 관련 법령에 따라 개인정보 보호를 위한 보호조치, 재위탁 제한, 관리·감독 등을 정하고 위탁 업무가 안전하게 처리되도록 관리합니다.</p><div class="table-wrap"><table><thead><tr><th scope="col">위탁받는 자(수탁자)</th><th scope="col">위탁 업무 내용</th><th scope="col">위탁 항목</th><th scope="col">보유·이용 기간</th></tr></thead><tbody><tr><td>Supabase, Inc. (연락처: <span class="todo">[Supabase 개인정보 처리방침에 게시된 연락처 확인 후 기재]</span>)</td><td>데이터베이스·인증·실시간 통신·Edge Functions·파일 저장소 운영(서버 리전: <span class="todo">[Supabase 리전 — 서울 리전 권장]</span>)</td><td>제2조의 개인정보 전체(서비스 데이터)</td><td>위탁 계약 종료 시(서비스 운영 기간) 및 제2조·제6조의 보유 기간에 따름</td></tr><tr><td>Expo, Inc. (연락처: <span class="todo">[Expo 개인정보 처리방침에 게시된 연락처 확인 후 기재]</span>)</td><td>모바일 앱 푸시 알림 발송 대행(Expo Push API)</td><td>기기 푸시 토큰, 알림 제목·본문(닉네임·약속 정보·메시지 미리보기 최대 30자 등), 앱 식별 정보</td><td>발송 처리 목적 달성 시까지(발송 후 지체 없이 파기 <span class="todo">[Expo 보관 정책 확인 필요]</span>)</td></tr><tr><td>Google LLC (FCM)</td><td>Android 기기 푸시 알림 전달 인프라</td><td>기기 푸시 토큰, 알림 내용</td><td>전달 목적 달성 시까지</td></tr><tr><td>Apple Inc. (APNs)</td><td>iOS 기기 푸시 알림 전달 인프라</td><td>기기 푸시 토큰, 알림 내용</td><td>전달 목적 달성 시까지</td></tr><tr><td>주식회사 카카오</td><td>(1) 카카오 로그인 계정 인증 (2) 장소 검색(카카오 로컬 API)</td><td>(1) 카카오 계정 식별자·이메일 등 (2) 검색어 및 지역명</td><td>(1) 로그인 처리 목적 달성 시까지 (2) 요청 처리 시까지</td></tr><tr><td>Apple Inc.</td><td>Apple로 시작하기(Apple 로그인) 계정 인증</td><td>Apple 계정 식별자, 이메일(가리기 주소 포함)</td><td>로그인 처리 목적 달성 시까지</td></tr><tr><td>Google LLC</td><td>Google로 시작하기(Google 로그인) 계정 인증</td><td>Google 계정 식별자, 이메일, 이름·프로필 이미지 등</td><td>로그인 처리 목적 달성 시까지</td></tr></tbody></table></div><blockquote class="note"><strong>1차 출시 미적용:</strong> 휴대폰 본인인증(포트원 PASS)을 이용하지 않으므로, 포트원 및 인증기관(다날·NHN KCP 등)에 대한 개인정보 처리 위탁이 없습니다. 추후 사업자 등록 후 본인인증을 도입하면 이 표에 추가하여 공개하고 필요한 동의를 받습니다.<br>위탁 업무의 내용이나 수탁자가 변경되는 경우 지체 없이 이 방침을 통해 공개합니다.</blockquote></section><section class="article" id="sec-5"><h2 class="article-title">제5조 (개인정보의 국외 이전)</h2><p>운영자는 서비스 제공을 위해 아래와 같이 개인정보를 국외로 이전(처리 위탁·보관 포함)하고 있습니다. (<span class="todo">[국외 이전 근거: 개인정보 보호법 제28조의8 제1항에 따른 이전 — 처리위탁·보관 및 계약 이행을 위해 필요한 범위. 법률 검토 후 확정]</span>)</p><div class="table-wrap"><table><thead><tr><th scope="col">이전받는 자(법인명·연락처)</th><th scope="col">이전 국가</th><th scope="col">이전 시기·방법</th><th scope="col">이전 항목</th><th scope="col">이용 목적</th><th scope="col">보유·이용 기간</th></tr></thead><tbody><tr><td>Supabase, Inc. (<span class="todo">[연락처 — 개인정보 처리방침 확인 후 기재]</span>)</td><td><span class="todo">[미국 또는 리전 국가 — 프로젝트 리전 확정 후 기재]</span></td><td>서비스 가입·이용 시마다 정보통신망을 통한 전송</td><td>제2조의 개인정보 전체(서비스 데이터)</td><td>데이터 저장·인증·서버 기능·파일 저장소 운영</td><td>위탁 계약 종료 시 및 제2조·제6조의 보유 기간에 따름</td></tr><tr><td>Expo, Inc. (<span class="todo">[연락처 — 개인정보 처리방침 확인 후 기재]</span>)</td><td>미국</td><td>푸시 알림 발송 시마다 정보통신망을 통한 전송</td><td>기기 푸시 토큰, 알림 제목·본문</td><td>푸시 알림 발송 대행</td><td>발송 처리 시까지</td></tr><tr><td>Google LLC (FCM)</td><td>미국</td><td>푸시 알림 발송 시마다 정보통신망을 통한 전송</td><td>기기 푸시 토큰, 알림 내용</td><td>Android 푸시 알림 전달</td><td>전달 처리 시까지</td></tr><tr><td>Apple Inc. (APNs)</td><td>미국</td><td>푸시 알림 발송 시마다 정보통신망을 통한 전송</td><td>기기 푸시 토큰, 알림 내용</td><td>iOS 푸시 알림 전달</td><td>전달 처리 시까지</td></tr><tr><td>Apple Inc.</td><td>미국</td><td>iOS에서 Apple 로그인 시마다 정보통신망을 통한 전송</td><td>Apple 계정 식별자, 이메일(가리기 주소 포함)</td><td>Apple 계정 인증</td><td>로그인 처리 시까지</td></tr><tr><td>Google LLC</td><td>미국</td><td>Google 로그인 시마다 정보통신망을 통한 전송</td><td>Google 계정 식별자, 이메일, 이름·프로필 이미지 등</td><td>Google 계정 인증</td><td>로그인 처리 시까지</td></tr></tbody></table></div><ul><li><strong>이전 근거·보호조치:</strong> <span class="todo">[개인정보 보호법 제28조의8 제1항에 따른 근거 및 같은 조에 따른 계약상 보호조치(안전성 확보조치, 고충처리·분쟁해결, 재이전 제한 등) 내용을 법률 검토 후 기재]</span></li><li><strong>거부 방법 및 효과:</strong> 국외 이전을 원하지 않는 경우 서비스 가입·로그인을 하지 않거나 회원 탈퇴(마이페이지 → 계정 삭제) 또는 이메일(<code>kokfit.official@gmail.com</code>)로 거부 의사를 밝힐 수 있습니다. 다만, 국외 이전은 서비스 제공(데이터 저장·인증·푸시 알림 등)에 필수적이므로 거부 시 서비스의 전부 또는 일부(해당 기능)를 이용할 수 없습니다.</li><li><strong>Supabase 리전:</strong> Supabase 프로젝트를 대한민국(서울) 리전으로 생성하면 데이터베이스의 저장 위치를 국내로 둘 수 있습니다. 다만, Supabase, Inc.(미국 법인)의 지원·운영 과정에서의 접근 가능성 등에 대한 국외 이전 해당 여부는 리전 확정 후 법률 검토를 거쳐 이 표에 정확히 반영합니다.</li></ul></section><section class="article" id="sec-6"><h2 class="article-title">제6조 (개인정보의 파기 절차 및 방법)</h2><ol><li><strong>파기 사유:</strong> 운영자는 개인정보의 처리 목적이 달성되거나, 회원이 탈퇴하거나, 동의를 철회한 경우 등 보유 기간이 끝나면 지체 없이 해당 개인정보를 파기합니다. 다만, 다른 법률에 따라 보존해야 하는 경우에는 해당 기간 동안 분리 보관한 뒤 파기합니다.</li><li><strong>파기 절차(계정 삭제 시):</strong><ul><li><strong>즉시(탈퇴 요청 시):</strong> 프로필 카드의 종목·지역·시간대·목표 대회 정보, 스와이프 기록, 기기 푸시 토큰, 알림·알림 설정, 전적 인증 신청 기록이 삭제되고, 프로필은 비공개(닉네임·자기소개 등 삭제, 상태 &quot;탈퇴&quot;)로 전환됩니다. 진행 중인 매칭은 종료되고 진행 중인 트라이얼 약속은 취소되며, 상대 채팅방에는 &quot;탈퇴한 사용자&quot;로 표시됩니다. 로그인 계정은 소프트 삭제되어 같은 소셜 계정으로 다시 로그인할 수 없게 됩니다.</li><li><strong>탈퇴일부터 30일 이내(완전 파기):</strong> 남은 개인정보(프로필 일부, 매칭·채팅 메시지·트라이얼 약속·평가·노쇼 신고·신고·차단·제재 기록, 인증 신청의 증빙 이미지 등)를 데이터베이스에서 연쇄 삭제하고 로그인 계정을 완전히 삭제합니다. 이 기간 동안 탈퇴한 회원의 정보는 서비스 화면에 노출되지 않습니다.</li><li><strong>재가입 제한 예외:</strong> 이용 정지 또는 영구 정지 중에 탈퇴한 회원은 제재를 피하는 재가입을 막기 위해 소셜 로그인 계정 식별 정보 등 필요한 최소한의 정보만을 정지 기간(영구 정지는 영구) 동안 별도 보관할 수 있습니다. (1차 출시에는 본인인증 DI·해시를 수집하지 않습니다.)</li></ul></li><li><strong>파기 방법:</strong><ul><li>전자적 파일 형태: 복구·재생이 불가능한 방법으로 삭제하거나 기록을 재생할 수 없도록 파기합니다.</li><li>데이터베이스 행 삭제, 비공개 저장소(증빙 이미지)의 파일 삭제, 로그인 계정 완전 삭제의 방법으로 파기합니다.</li><li>종이 문서는 해당 없는 사업 구조(온라인 전용)입니다.</li></ul></li><li><strong>법령에 따른 보존:</strong> 현행 서비스는 무료이며 유료 결제가 없어 전자상거래법상 계약·결제 기록 보존 의무는 발생하지 않습니다. 다만, 관련 법령(예: 통신비밀보호법, 정보통신망법, 개인정보보호법 시행령에 따른 접속기록 보관 등)에 따라 보존해야 하는 정보가 있는 경우 해당 법령에서 정한 기간 동안 보관한 뒤 파기합니다. <span class="todo">[접속기록 보관 의무 해당 여부·기간 — 법률 검토 후 기재]</span></li><li><strong>알림 보관:</strong> 앱 내 알림은 생성일부터 90일 후 자동 삭제됩니다.</li></ol></section><section class="article" id="sec-7"><h2 class="article-title">제7조 (정보주체의 권리·의무 및 행사 방법)</h2><ol><li>정보주체(회원)는 운영자에 대해 언제든지 다음 각 호의 권리를 행사할 수 있습니다.<ul><li>개인정보의 열람 요구</li><li>오류가 있는 경우 정정 요구</li><li>삭제 요구</li><li>처리 정지 요구</li><li>동의 철회(마케팅 수신 동의 등)</li></ul></li><li><strong>앱 안에서 바로 할 수 있는 것:</strong><ul><li>마이페이지 → 계정 삭제: 즉시 탈퇴 및 삭제 요청(제6조)</li><li>마이페이지 → 알림 설정: 매칭·메시지, 트라이얼 리마인드, 마케팅·소식 수신, 야간 방해 금지 설정 변경(마케팅 동의 철회 포함)</li><li>마이페이지 → 차단한 사용자: 차단 목록 확인·차단 해제</li><li>마이페이지 → 신고 내역: 내가 접수한 신고의 처리 상태 확인</li><li>마이페이지 → 내 카드 미리보기: 다른 회원에게 보이는 내 카드 확인</li><li>기기 설정: 사진·알림 권한 변경 및 철회 (1차 출시에는 위치 권한을 요청하지 않음)</li></ul></li><li><strong>이메일·문의 창구를 통한 행사:</strong> 앱에서 제공하지 않는 열람·정정·삭제·처리 정지 요청, 동의 철회 등은 마이페이지 → 문의하기 또는 이메일 <strong>kokfit.official@gmail.com</strong>으로 요청할 수 있습니다. 운영자는 본인 확인 후 관련 법령이 정한 기간 안에 지체 없이 처리하고 결과를 알려 드립니다. (1차 출시에는 위치정보를 수집하지 않아 위치정보 수집·이용·제공사실 확인자료 열람·정정 요구는 해당 없음)</li><li>정보주체는 법정대리인이나 위임을 받은 자를 통해 권리를 행사할 수 있습니다. 이 경우 위임장 등을 제출해야 합니다.</li><li>운영자는 정보주체의 요청이 정당한 사유 없이 거절될 경우 그 사유를 알리고, 이에 대해 이의 제기·분쟁 조정을 신청할 수 있음을 안내합니다.</li><li>만 19세 이상만 가입할 수 있으므로 만 14세 미만 아동의 법정대리인 동의 절차는 운영하지 않습니다(제10조).</li></ol></section><section class="article" id="sec-8"><h2 class="article-title">제8조 (개인정보의 안전성 확보 조치)</h2><p>운영자는 개인정보의 안전성 확보를 위해 다음 조치를 취하고 있습니다.</p><ol><li><strong>관리적 조치:</strong> 내부 관리계획 수립·시행(1인 운영 구조에 맞는 접근 권한 관리·점검 절차), 개인정보 취급자 최소화(운영자 본인), 정기적인 자체 점검, 개인정보 보호책임자 지정.</li><li><strong>기술적 조치:</strong><ul><li>데이터베이스 행 단위 접근 제어(RLS): 각 회원은 원칙적으로 본인 데이터만 조회·수정할 수 있고, 매칭·채팅·트라이얼 약속은 매칭 당사자만 조회할 수 있습니다. 민감·운영 항목(연령 확인·출생연도, 제재 상태, 평가 점수 등)은 서버 기능만 변경할 수 있습니다.</li><li>모든 통신 구간 암호화(HTTPS/TLS).</li><li>1차 출시에서는 본인인증을 하지 않아 DI를 수집·저장하지 않음(사업자 등록 후 도입 시 비밀값을 더한 SHA-256 해시로 저장 예정).</li><li>카카오·Supabase·Expo 등 서비스 키 등 비밀 키는 서버(Edge Functions 비밀 환경변수)에만 보관하며 앱에 넣지 않음.</li><li>증빙 이미지는 비공개 저장소에 보관하고 접근 권한을 제한(본인 업로드·조회, 운영자 검토는 서버 권한).</li><li>접속 기록·오류 로그 점검 및 부정 접근 모니터링.</li></ul></li><li><strong>물리적 조치:</strong> 별도의 서버실 없이 신뢰할 수 있는 클라우드 인프라(Supabase 등)의 물리적 보호 구역을 이용합니다.</li></ol></section><section class="article" id="sec-9"><h2 class="article-title">제9조 (개인위치정보 — 1차 출시 미적용)</h2><blockquote class="note"><strong>현재 결정(2026-12-18): 비사업자 1차 출시 모드 — 위치 체크인 비활성화.</strong> 1차 출시에서는 위치 권한을 요청하지 않고 위치정보를 일체 수집·이용하지 않으므로, 위치정보법 제21조의2의 개인위치정보 처리 조항이 적용되지 않습니다. 아래 2·3항은 사업자 등록 후 도착 체크인을 도입할 때를 위한 안내입니다(<code>kokfit/legal/location-and-compliance-check.md</code> 참조).</blockquote><ol><li><strong>1차 출시에서 위치정보를 수집하지 않습니다.</strong><ul><li>운영자는 1차 출시에서 위치 권한(앱 사용 중·백그라운드 모두)을 요청하지 않으며, 단말기 위치 좌표를 조회·전송·저장하지 않습니다. 도착 체크인 기능을 제공하지 않습니다.</li><li>위치정보 수집·이용·제공사실 확인자료, 위치정보관리책임자, 위치기반서비스사업자 신고 등 위치정보법상 조치 의무는 1차 출시에서 발생하지 않습니다(해당 없음).</li></ul></li><li><strong>회원의 위치가 아닌 정보:</strong> 활동 지역(시·도·시·군·구·행정동 이름)은 회원이 선택한 지역명이고, 트라이얼 약속의 체육관 이름·주소·좌표(<code>gym_lat</code>, <code>gym_lng</code>)는 회원의 위치를 측위한 정보가 아니라 장소 정보입니다(상대 화면에 좌표는 표시되지 않음).</li><li><strong>추후 도입 시(사업자 등록 후 재개):</strong> 위치 기반 도착 체크인을 도입하면, 운영자는 시행 전에 위치정보법 제15조·제19조·제21조의2 등에 따른 다음 사항을 이 방침과 이용약관에 반영하고 <strong>OS 위치 권한과 별개로 앱 내 위치정보 수집·이용 동의를 새로 받습니다.</strong><ul><li>개인위치정보의 처리 목적·보유 기간, 수집 방법, 파기 절차·방법, 제3자 제공 여부</li><li>위치정보 수집·이용·제공사실 확인자료의 보유 근거·보유 기간, 위치정보관리책임자, 이용자의 권리(동의 철회·일시 중지·열람·정정 요구)와 행사 방법, 위치정보법 제28조에 따른 방송미디어통신위원회 재정 안내</li><li><strong>재동의·개정 안내:</strong> 방침·약관 개정 내용은 시행일 7일 전부터(정보주체에게 불리한 변경은 30일 전부터) 앱 내 공지·알림으로 안내하고, 도착 체크인 이용 전 별도 동의를 받습니다. 동의하지 않아도 도착 체크인을 제외한 서비스는 이용할 수 있습니다.</li></ul></li></ol></section><section class="article" id="sec-10"><h2 class="article-title">제10조 (만 19세 미만 아동·청소년의 개인정보)</h2><ol><li>콕핏은 <strong>만 19세 이상만 이용할 수 있는 서비스</strong>로, 만 19세 미만 아동·청소년의 개인정보를 수집하지 않습니다.</li><li>1차 출시에서는 휴대폰 본인인증을 하지 않으므로, 운영자는 회원이 가입 시 <strong>만 19세 이상임을 확인하고 직접 입력한 출생연도</strong>로 만 나이를 계산해 만 19세 미만인 사람의 가입을 거부하며, 데이터베이스에도 출생연도 제한(만 19세 미만이 되는 출생연도는 저장되지 않도록 검증)을 두어 이중으로 확인합니다. 회원은 만 19세 이상임을 확인하고 출생연도·성별을 사실대로 입력해야 합니다.</li><li>만 14세 미만 아동의 개인정보 수집에 대한 법정대리인 동의 절차는 운영하지 않으며, 만 19세 미만의 가입 또는 이용이 확인된 경우 해당 계정과 정보를 지체 없이 삭제합니다. 사업자 등록 후 휴대폰 본인인증을 도입하면 본인인증 결과의 생년월일로 다시 확인합니다.</li><li>보호자 등이 만 19세 미만 아동이 서비스를 이용한 사실을 발견한 경우 <code>kokfit.official@gmail.com</code>으로 알려 주시면 확인 후 조치하겠습니다.</li></ol></section><section class="article" id="sec-11"><h2 class="article-title">제11조 (자동화된 결정에 관한 사항)</h2><ol><li>운영자는 신고 누적·노쇼 확정 기록을 바탕으로 다음의 이용 제한(제재)을 <strong>자동화된 기준</strong>으로 집행합니다(제2조·약관 제10조).<ul><li>&quot;연애·만남 목적&quot;·&quot;성적 불쾌감&quot; 신고의 첫 접수 시 검토 전 7일 이용 정지</li><li>서로 다른 신고자 수 누적(기각 제외): 1~2 경고, 3 1일 정지, 5 7일 정지+카드 숨김, 7 30일 정지, 9 영구 정지</li><li>확정 노쇼 3회 누적 시 7일간 새 카드 보내기 제한</li></ul></li><li>자동화된 결정의 기준은 위와 같으며(약관 제10조에 공개), 회원은 자동화된 결정에 대해 설명을 요구하거나 이의를 제기할 수 있습니다. 이의는 이메일 <code>kokfit.official@gmail.com</code>(제목 예: <code>[콕핏] 이용 제한 이의 신청</code>) 또는 마이페이지 → 문의하기로 접수합니다.</li><li>운영자는 이의가 접수되면 <span class="todo">[문의·이의 신청 처리 기간]</span> 안에 사람이 직접 검토한 결과를 안내하며, 결정이 잘못되었거나 기준이 적용될 수 없는 상황임이 확인되면 조치를 해제·조정합니다.</li><li>회원은 자동화된 결정이 자신의 권리·의무에 중대한 영향을 미치는 경우 관련 법령(개인정보 보호법 제37조의2)에 따른 설명·이의 제기 권리를 행사할 수 있습니다.</li></ol></section><section class="article" id="sec-12"><h2 class="article-title">제12조 (개인정보 보호책임자)</h2><p>운영자는 개인정보 처리에 관한 업무를 총괄해서 책임지고, 개인정보 처리와 관련한 정보주체의 불만 처리 및 피해 구제를 위해 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p><ul><li><strong>개인정보 보호책임자:</strong> <span class="todo">[성명]</span> / <span class="todo">[직책]</span></li><li><strong>연락처:</strong> 이메일 <code>kokfit.official@gmail.com</code> / 전화 <span class="todo">[전화번호]</span></li><li>정보주체는 개인정보 보호 관련 문의, 불만 처리, 피해 구제 등에 관하여 개인정보 보호책임자에게 문의할 수 있습니다. 운영자는 지체 없이 답변·처리합니다.</li><li>1차 출시에는 위치정보를 수집하지 않아 별도의 위치정보관리책임자를 두지 않습니다. 사업자 등록 후 위치 기반 기능을 도입하면 위치정보관리책임자를 지정해 공개하고 같은 연락처로 문의를 받습니다.</li></ul></section><section class="article" id="sec-13"><h2 class="article-title">제13조 (정보주체의 권익침해에 대한 구제방법)</h2><p>정보주체는 개인정보 침해로 인한 구제를 받기 위해 아래 기관에 분쟁 조정·상담을 신청할 수 있습니다.</p><ul><li><strong>개인정보 분쟁조정위원회:</strong> 1833-6972 / www.kopico.go.kr</li><li><strong>한국인터넷진흥원 개인정보침해신고센터:</strong> 118 / privacy.kisa.or.kr</li><li><strong>대검찰청·경찰청 사이버수사국:</strong> 1301 / cyberbureau.police.go.kr</li><li><strong>방송미디어통신위원회(위치정보 관련 분쟁 재정):</strong> <span class="todo">[1차 출시에는 위치정보를 수집하지 않아 해당 없음 — 사업자 등록 후 위치 기반 기능 도입 시 연락처 확인·기재]</span></li><li><strong>소비자분쟁조정위원회(한국소비자원):</strong> 1372 / www.kca.go.kr</li></ul></section><section class="article" id="sec-14"><h2 class="article-title">제14조 (개인정보 처리방침의 변경)</h2><ol><li>이 방침은 <span class="todo">[시행일]</span>부터 적용됩니다.</li><li>방침을 변경할 때에는 시행일 7일 전부터(정보주체에게 불리한 변경은 시행일 30일 전부터) 앱 내 공지·알림 등으로 알리고, 이전 버전을 확인할 수 있도록 합니다.</li><li>정보주체의 권리에 중대한 변경이 있는 경우에는 관련 법령에 따라 별도의 동의를 받을 수 있습니다.</li></ol></section><section class="article" id="sec-15"><h2 class="article-title">제15조 (적용 범위 및 기타)</h2><ol><li>이 방침은 운영자가 운영하는 콕핏 서비스에 적용됩니다. 외부 링크나 다른 사업자의 서비스에 대해서는 해당 사업자의 개인정보 처리방침이 적용됩니다.</li><li>운영자는 국외에서 대한민국 정보주체의 개인정보를 직접 수집·처리하지 않습니다(국외 직접 수집에 따른 처리 국가명 고지 대상 해당 없음).</li><li>운영자는 가명정보를 처리하지 않으며, 민감정보(건강·사상·신념·유전·생체인식 정보 등)를 수집하지 않습니다. 다만, 전적 인증을 위해 자발적으로 제출한 대회 대진표·결과 이미지는 검토 목적에 한하여 처리합니다.</li><li>쿠키 등 자동 수집 장치: 앱은 쿠키·광고 식별자·분석 SDK를 사용하지 않습니다. 약관·개인정보 처리방침을 게시하는 웹 페이지는 <span class="todo">[웹 페이지 게시 시 쿠키 사용 여부 확인 후 — 쿠키를 사용하지 않으면 &quot;사용하지 않음&quot;, 사용하면 설치·운영 및 거부 방법 기재]</span>.</li><li>1차 출시에서는 위치정보를 수집하지 않습니다. 사업자 등록 후 위치 기반 기능을 도입하면 관련 법령에 따른 동의·고지 절차를 거쳐 이 방침을 개정합니다.</li><li>이 방침에 명시되지 않은 사항은 관련 법령과 약관에 따릅니다.</li></ol><hr></section>
+    <div class="doc-footer-actions">
+      <a class="btn btn-primary" href="terms.html">이용약관 보기 →</a>
+      <a class="btn btn-ghost" href="index.html">홈으로</a>
+    </div>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 콕핏(Cokfit) · 배드민턴 복식 파트너 매칭 서비스</span>
+    <span class="footer-links">
+      <a href="index.html">홈</a>
+      <a href="terms.html">이용약관</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="mailto:kokfit.official@gmail.com">kokfit.official@gmail.com</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
