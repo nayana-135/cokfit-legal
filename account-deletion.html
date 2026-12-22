@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>콕핏 계정 삭제 안내 · 콕핏 Cokfit</title>
+<meta name="description" content="콕핏(Cokfit) 계정 및 개인정보 삭제 방법 안내.">
+<meta name="theme-color" content="#0B6E4F">
+<meta property="og:title" content="콕핏 계정 삭제 안내 · 콕핏 Cokfit">
+<meta property="og:description" content="콕핏(Cokfit) 계정 및 개인정보 삭제 방법 안내.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --green: #0B6E4F;
+  --green-dark: #07543C;
+  --green-soft: #E7F3EE;
+  --lime: #C9F27B;
+  --ink: #17201C;
+  --ink-2: #3D4A44;
+  --muted: #64716B;
+  --line: #DCE5E0;
+  --bg: #F4F7F5;
+  --card: #FFFFFF;
+  --radius: 16px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--green); text-underline-offset: 3px; }
+a:hover { color: var(--green-dark); }
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: saturate(150%) blur(10px);
+  -webkit-backdrop-filter: saturate(150%) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  max-width: 1080px; margin: 0 auto; padding: 12px 20px;
+  display: flex; align-items: center; gap: 16px; justify-content: space-between;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 18px; letter-spacing: -.02em; }
+.brand .logo-mark { width: 34px; height: 34px; border-radius: 9px; display: block; }
+.brand small { font-weight: 600; color: var(--muted); font-size: 12px; letter-spacing: .02em; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.nav-link {
+  text-decoration: none; color: var(--ink-2); font-weight: 600; font-size: 14px;
+  padding: 8px 12px; border-radius: 10px; white-space: nowrap;
+}
+.nav-link:hover { background: var(--green-soft); color: var(--green-dark); }
+.nav-link.active { background: var(--green); color: #fff; }
+main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 56px; }
+.hero {
+  background: linear-gradient(160deg, #0B6E4F 0%, #07543C 100%);
+  color: #fff; border-radius: 22px; padding: 36px 32px; margin-bottom: 22px;
+  position: relative; overflow: hidden;
+}
+.hero::after {
+  content: ""; position: absolute; right: -70px; top: -90px; width: 260px; height: 260px;
+  border-radius: 50%; background: radial-gradient(circle, rgba(201,242,123,.32), rgba(201,242,123,0) 68%);
+}
+.hero .eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--lime); margin-bottom: 8px; }
+.hero h1 { margin: 0 0 10px; font-size: clamp(26px, 5vw, 38px); line-height: 1.25; letter-spacing: -.03em; font-weight: 800; position: relative; z-index: 1; }
+.hero p { margin: 0; color: rgba(255,255,255,.86); max-width: 60ch; font-size: 15.5px; position: relative; z-index: 1; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; position: relative; z-index: 1; }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22);
+  padding: 5px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; color: #fff;
+}
+.doc-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: start; }
+@media (min-width: 980px) {
+  .doc-layout { grid-template-columns: 250px minmax(0, 1fr); }
+  .doc-aside { position: sticky; top: 84px; }
+}
+.doc-aside { display: flex; flex-direction: column; gap: 12px; }
+.return-link {
+  display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+  font-size: 13.5px; font-weight: 600; color: var(--ink-2); padding: 10px 14px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+}
+.return-link:hover { border-color: var(--green); color: var(--green-dark); }
+.toc {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 12px 14px; font-size: 13.5px;
+}
+.toc summary { cursor: pointer; font-weight: 700; color: var(--ink); padding: 2px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: "\25BE"; color: var(--muted); }
+.toc[open] summary::after { content: "\25B4"; }
+.toc ol { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 2px; max-height: 62vh; overflow: auto; }
+.toc a { display: block; text-decoration: none; color: var(--ink-2); padding: 5px 8px; border-radius: 8px; line-height: 1.45; }
+.toc a:hover { background: var(--green-soft); color: var(--green-dark); }
+.doc {
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+  padding: clamp(22px, 4vw, 44px); box-shadow: 0 1px 2px rgba(11,60,45,.04);
+}
+.doc-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13.5px; color: var(--muted); padding-bottom: 16px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+.doc-meta strong { color: var(--ink-2); font-weight: 600; }
+.doc-intro { font-size: 16.5px; color: var(--ink-2); }
+.doc h2.article-title {
+  font-size: clamp(19px, 2.6vw, 22px); line-height: 1.4; letter-spacing: -.02em; font-weight: 800;
+  margin: 0 0 12px; padding-left: 14px; border-left: 4px solid var(--green); scroll-margin-top: 84px;
+}
+.article { padding: 28px 0 6px; border-top: 1px solid var(--line); margin-top: 24px; }
+.article.doc-head { border-top: 0; margin-top: 0; padding: 14px 0 4px; }
+.doc-head > p:first-child { font-size: 16.5px; color: var(--ink-2); }
+.doc h3 { font-size: 16.5px; font-weight: 700; margin: 26px 0 8px; color: var(--green-dark); letter-spacing: -.01em; scroll-margin-top: 84px; }
+.doc h4 { font-size: 15px; font-weight: 700; margin: 20px 0 6px; color: var(--ink-2); }
+.doc p { margin: 0 0 12px; }
+.doc strong { font-weight: 700; color: var(--ink); }
+.doc ol, .doc ul { margin: 0 0 14px; padding-left: 1.35em; }
+.doc li { margin: 5px 0; }
+.doc li > ol, .doc li > ul { margin: 5px 0 4px; }
+.doc li::marker { color: var(--green); font-weight: 600; }
+.doc code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; background: var(--green-soft); color: var(--green-dark); padding: 2px 6px; border-radius: 6px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+blockquote.note {
+  margin: 16px 0; padding: 14px 18px; background: var(--green-soft);
+  border-left: 4px solid var(--green); border-radius: 0 12px 12px 0; color: var(--ink-2); font-size: 14.5px;
+}
+.table-wrap { margin: 12px 0 18px; border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; background: #fff; }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 13.8px; line-height: 1.6; }
+thead th { background: var(--green-soft); color: var(--green-dark); text-align: left; font-weight: 700; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+tbody td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:nth-child(even) td { background: #FAFCFB; }
+.doc-footer-actions { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 11px 16px; border-radius: 12px; text-decoration: none; font-size: 14px; font-weight: 700; }
+.btn-primary { background: var(--green); color: #fff; }
+.btn-primary:hover { background: var(--green-dark); color: #fff; }
+.btn-ghost { background: #fff; color: var(--green-dark); border: 1px solid var(--line); }
+.btn-ghost:hover { border-color: var(--green); }
+.home-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 760px) { .home-grid { grid-template-columns: 1fr 1fr; } }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px;
+  display: flex; flex-direction: column; gap: 10px; transition: border-color .15s, transform .15s;
+}
+.card:hover { border-color: var(--green); }
+.card h2 { margin: 0; font-size: 21px; letter-spacing: -.02em; font-weight: 800; color: var(--ink); }
+.card p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+.card .go { margin-top: auto; padding-top: 8px; font-weight: 700; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; color: var(--green); }
+.facts { display: grid; gap: 8px; margin: 6px 0 0; padding: 0; list-style: none; }
+.facts li { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--ink-2); }
+.facts li::before { content: ""; flex: none; width: 7px; height: 7px; margin-top: 9px; border-radius: 50%; background: var(--green); }
+.info-block { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px 26px; margin-top: 16px; }
+.info-block h2 { margin: 0 0 8px; font-size: 18px; letter-spacing: -.02em; }
+.info-block p { margin: 0 0 6px; font-size: 14.5px; color: var(--ink-2); }
+.info-block ul { margin: 6px 0 0; padding-left: 1.2em; color: var(--ink-2); font-size: 14.5px; }
+.email-link { font-weight: 700; word-break: break-all; }
+.site-footer { border-top: 1px solid var(--line); background: #fff; }
+.footer-inner { max-width: 1080px; margin: 0 auto; padding: 22px 20px 30px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; justify-content: space-between; font-size: 13px; color: var(--muted); }
+.footer-inner a { color: var(--muted); text-decoration: none; }
+.footer-inner a:hover { color: var(--green-dark); }
+.footer-links { display: flex; gap: 14px; flex-wrap: wrap; }
+@media (max-width: 640px) {
+  body { font-size: 15.5px; line-height: 1.72; }
+  .header-inner { padding: 10px 14px; gap: 8px; }
+  .brand small { display: none; }
+  main { padding: 18px 14px 40px; }
+  .hero { padding: 26px 20px; border-radius: 18px; }
+  .doc { border-radius: 16px; }
+  .nav-link { font-size: 13px; padding: 7px 9px; }
+  .table-wrap { margin-left: -4px; margin-right: -4px; }
+}
+@media print {
+  .site-header, .site-footer, .doc-aside, .doc-footer-actions { display: none !important; }
+  body { background: #fff; }
+  main { padding: 0; max-width: none; }
+  .doc { border: 0; box-shadow: none; padding: 0; }
+  .doc-layout { display: block; }
+  a { color: inherit; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="콕핏 Cokfit 홈"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+  <rect width="64" height="64" rx="16" fill="#0B6E4F"/>
+  <g transform="rotate(-28 32 32)">
+    <path d="M14 30 L44 30 L52 32 L44 34 L14 34 Z" fill="#ffffff"/>
+    <circle cx="47" cy="32" r="5" fill="#C9F27B"/>
+    <path d="M18 36 L40 36 L34 42 L22 42 Z" fill="#ffffff" opacity=".85"/>
+  </g>
+</svg><span class="brand-text">콕핏 <small>Cokfit</small></span></a>
+    <nav aria-label="주요 문서"><a class="nav-link" href="index.html">홈</a><a class="nav-link" href="terms.html">이용약관</a><a class="nav-link" href="privacy.html">개인정보처리방침</a><a class="nav-link active" href="account-deletion.html" aria-current="page">계정 삭제</a></nav>
+  </div>
+</header>
+
+<main>
+<div class="doc-layout">
+  <aside class="doc-aside">
+    <a class="return-link" href="index.html">← 홈으로</a>
+    <details class="toc" open><summary>목차</summary><ol><li><a href="#d-1">1. 앱에서 바로 삭제하기 (가장 빠름)</a></li><li><a href="#d-2">2. 웹·이메일로 삭제 요청하기 (앱에 접속할 수 없을 때)</a></li><li><a href="#d-3">3. 삭제되는 정보와 시기</a></li></ol></details>
+  </aside>
+  <article class="doc">
+    <div class="doc-meta">
+      <span><strong>문서</strong> 콕핏 계정 삭제 안내</span>
+      <span><strong>버전</strong> 1.0</span>
+      <span><strong>시행일</strong> 2026-12-22</span>
+    </div>
+    <section class="article doc-head" id="sec-intro">
+      <p>콕핏(Cokfit) 계정과 개인정보를 삭제하는 방법을 안내합니다. Google Play 데이터 보안 정책에 따라, 앱을 설치하지 않아도 아래 방법으로 계정 삭제를 요청할 수 있습니다.</p>
+    </section>
+    <section class="article" id="d-1"><h2 class="article-title">1. 앱에서 바로 삭제하기 (가장 빠름)</h2>
+<ol><li>콕핏 앱을 열고 <strong>마이</strong> 탭으로 이동합니다.</li><li>맨 아래 <strong>계정 삭제</strong>를 누릅니다.</li><li>안내 내용을 확인하고 <strong>계정 삭제</strong>를 누릅니다.</li></ol>
+<p>탈퇴는 즉시 처리되며, 되돌릴 수 없습니다.</p>
+</section><section class="article" id="d-2"><h2 class="article-title">2. 웹·이메일로 삭제 요청하기 (앱에 접속할 수 없을 때)</h2>
+<p>아래 정보를 적어 <strong>kokfit.official@gmail.com</strong>으로 제목 <code>[콕핏] 계정 삭제 요청</code>으로 보내 주세요.</p>
+<ul><li>가입한 소셜 로그인 종류: 카카오 또는 Google (iOS 출시 후에는 Apple 포함)</li><li>닉네임 또는 로그인에 사용한 이메일 주소</li><li>(선택) 고유 태그(예: #A4K9)</li></ul>
+<p>운영자는 본인 확인 후 <strong>접수일부터 7일 이내</strong>에 계정을 삭제하고 결과를 회신합니다. 본인 확인을 위해 추가 정보를 요청할 수 있으며, 이 경우 처리 기간이 늘어날 수 있습니다. 계정 삭제 요청 처리 목적으로만 정보를 이용하고, 확인이 끝나면 지체 없이 파기합니다.</p>
+</section><section class="article" id="d-3"><h2 class="article-title">3. 삭제되는 정보와 시기</h2>
+<h4>즉시 삭제·비공개 처리</h4>
+<ul><li>파트너 카드가 탐색·매칭에서 즉시 사라지고, 진행 중인 매칭은 종료되며, 진행 중인 트라이얼 약속은 취소됩니다.</li><li>다른 회원의 채팅방에는 "탈퇴한 사용자"로 표시됩니다.</li><li>파트너 카드 구성 정보(종목·지역·시간대·목표 대회), 스와이프 기록, 기기 푸시 토큰, 알림·알림 설정, 대회 전적 인증 신청 기록과 증빙 이미지가 삭제됩니다. 프로필의 닉네임·자기소개 등도 삭제됩니다.</li><li>로그인 계정은 소프트 삭제되어 같은 소셜 계정으로 다시 로그인할 수 없게 됩니다.</li></ul>
+<h4>탈퇴일부터 30일 이내 완전 삭제</h4>
+<ul><li>매칭·채팅 메시지·트라이얼 약속·평가·노쇼 신고·신고·차단·제재 기록 등 남은 정보와 로그인 계정이 데이터베이스에서 완전히 삭제됩니다. 이 기간 동안 탈퇴한 회원의 정보는 서비스 화면에 노출되지 않습니다.</li></ul>
+<h4>안내 사항</h4>
+<ul><li>탈퇴 후 30일이 지나 정보가 완전히 삭제되면 다시 가입할 수 있습니다. 다만, 받은 평가·인증 배지·이전 대화는 복구되지 않습니다.</li><li>1차 출시에서는 휴대폰 본인인증을 하지 않아 명의 기준의 재가입 제한 정보를 별도로 보관하지 않습니다.</li><li>1차 출시에서는 위치정보를 수집하지 않으며, 위치기반서비스도 제공하지 않습니다.</li><li>앱 내에서 삭제할 수 있는 다른 정보: 마이페이지 → 알림 설정(알림 설정 변경·마케팅 수신 동의 철회), 마이페이지 → 차단한 사용자(차단 해제).</li><li>열람·정정·처리 정지 등 다른 권리 행사는 개인정보 처리방침(https://nayana-135.github.io/cokfit-legal/privacy.html)을 참고해 이메일로 요청할 수 있습니다.</li></ul></section>
+    <section class="article" id="contact">
+      <h2 class="article-title">문의 및 연결</h2>
+      <p>문의: <a href="mailto:kokfit.official@gmail.com">kokfit.official@gmail.com</a> · 운영자: 이상빈(개인 개발자)</p>
+      <p><a href="terms.html">이용약관 보기 →</a> · <a href="privacy.html">개인정보처리방침 보기 →</a></p>
+    </section>
+    <hr>
+    <div class="doc-footer-actions">
+      <a class="btn btn-primary" href="privacy.html">개인정보처리방침 보기 →</a>
+      <a class="btn btn-ghost" href="terms.html">이용약관 보기</a>
+      <a class="btn btn-ghost" href="index.html">홈으로</a>
+    </div>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 콕핏(Cokfit) · 배드민턴 복식 파트너 매칭 서비스</span>
+    <span class="footer-links">
+      <a href="index.html">홈</a>
+      <a href="terms.html">이용약관</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="account-deletion.html">계정 삭제 안내</a>
+      <a href="mailto:kokfit.official@gmail.com">kokfit.official@gmail.com</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
