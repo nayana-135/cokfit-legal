@@ -7,5 +7,5 @@
 - https://nayana-135.github.io/cokfit-legal/privacy.html — 콕핏 개인정보 처리방침
 - https://nayana-135.github.io/cokfit-legal/account-deletion.html — 계정 삭제 안내
 
-버전 1.0 (시행일 2026-12-22, 1차 출시 기준) · 운영자: 이상빈(개인 개발자)
+버전 1.1 (시행일 2026-12-27, 1차 출시 기준) · 운영자: 이상빈(개인 개발자)
 문의: kokfit.official@gmail.com
