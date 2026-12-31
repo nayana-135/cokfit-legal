@@ -673,6 +673,207 @@
       gap: 10px;
     }
 
+    /* All 8 types explorer */
+    .types-section {
+      margin-top: 20px;
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+    }
+
+    .types-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      gap: 8px;
+    }
+
+    .types-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .types-sub {
+      font-size: 12px;
+      color: var(--sub);
+      margin: 0 0 12px;
+    }
+
+    .types-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .type-card {
+      text-align: left;
+      padding: 12px 12px 13px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--line-strong);
+      background-color: var(--surface);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+
+    .type-card:hover {
+      border-color: var(--green);
+      background-color: var(--court-50);
+    }
+
+    .type-card.is-self {
+      background-color: var(--court-900);
+      border-color: var(--court-900);
+      color: var(--surface);
+    }
+
+    .type-card.is-selected:not(.is-self) {
+      border-color: var(--green);
+      background-color: var(--court-50);
+    }
+
+    .type-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    .type-chip {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: var(--radius-pill);
+      background-color: var(--fill);
+      color: var(--sub);
+      white-space: nowrap;
+    }
+
+    .type-chip.best {
+      background-color: var(--court-50);
+      color: var(--green);
+    }
+
+    .type-chip.self {
+      background-color: var(--volt);
+      color: var(--volt-ink);
+    }
+
+    .type-chip.watch {
+      background-color: var(--cork-soft);
+      color: var(--cork-ink);
+    }
+
+    .type-card-code {
+      font-size: 11px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .type-card.is-self .type-card-code {
+      color: var(--court-300);
+    }
+
+    .type-card-name {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .type-card.is-self .type-card-name {
+      color: var(--surface);
+    }
+
+    .type-card-badge {
+      font-size: 12px;
+      color: var(--sub);
+      line-height: 1.2;
+    }
+
+    .type-card.is-self .type-card-badge {
+      color: var(--court-100);
+    }
+
+    .type-detail-panel {
+      margin-top: 12px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      background-color: var(--bg);
+      display: none;
+    }
+
+    .type-detail-panel.open {
+      display: block;
+    }
+
+    .type-detail-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .type-detail-name {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .type-detail-close {
+      min-width: 32px;
+      height: 32px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-pill);
+      background-color: var(--surface);
+      color: var(--ink-2);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .type-detail-one {
+      margin: 0 0 10px;
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.5;
+    }
+
+    .type-detail-court {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: var(--court-900);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    .type-detail-court svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .type-detail-meta {
+      font-size: 13px;
+      color: var(--ink);
+      line-height: 1.48;
+    }
+
+    .type-detail-meta strong {
+      color: var(--green);
+    }
+
     .share-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -898,6 +1099,23 @@
           <button type="button" class="btn-secondary" id="btn-copy-link">결과 링크 복사</button>
         </div>
       </div>
+
+      <section class="types-section" aria-labelledby="types-heading">
+        <div class="types-head">
+          <h3 class="types-title" id="types-heading">전체 8가지 유형과 내 궁합</h3>
+        </div>
+        <p class="types-sub">카드를 눌러 보면 각 유형의 특징과 코트 위치를 확인할 수 있어요.</p>
+        <div class="types-grid" id="types-grid"></div>
+        <div class="type-detail-panel" id="type-detail-panel" aria-live="polite">
+          <div class="type-detail-top">
+            <h4 class="type-detail-name" id="td-name"></h4>
+            <button type="button" class="type-detail-close" id="td-close" aria-label="유형 상세 닫기">닫기</button>
+          </div>
+          <p class="type-detail-one" id="td-one"></p>
+          <div class="type-detail-court" id="td-court"></div>
+          <div class="type-detail-meta" id="td-meta"></div>
+        </div>
+      </section>
 
       <div class="cta-panel">
         <h3 class="cta-title">내 지역 실제 대회 파트너 찾아보기</h3>
@@ -1177,9 +1395,113 @@
         return "all_control";
       }
 
+      const MATCH_MAP = {
+        front_attack: { best: ["back_attack", "all_defense"], watch: "front_control" },
+        front_control: { best: ["back_attack", "all_attack"], watch: "front_attack" },
+        back_attack: { best: ["front_attack", "front_control"], watch: "back_control" },
+        back_control: { best: ["front_attack", "all_attack"], watch: "back_attack" },
+        all_control: { best: ["back_attack", "all_attack"], watch: "front_defense" },
+        all_defense: { best: ["front_attack", "back_attack"], watch: "back_control" },
+        all_attack: { best: ["front_control", "all_control"], watch: "back_attack" },
+        front_defense: { best: ["all_control", "all_attack"], watch: "front_control" }
+      };
+
+      const TYPE_ORDER = [
+        "front_attack",
+        "front_control",
+        "back_attack",
+        "back_control",
+        "all_control",
+        "all_defense",
+        "all_attack",
+        "front_defense"
+      ];
+
+      let currentResultKey = null;
+      let selectedTypeKey = null;
+
+      function getCompatLabel(selfKey, otherKey) {
+        if (selfKey === otherKey) return { text: "내 유형", cls: "self" };
+        const m = MATCH_MAP[selfKey];
+        if (!m) return { text: "무난", cls: "" };
+        if (m.best.includes(otherKey)) return { text: "찰떡 궁합", cls: "best" };
+        if (m.watch === otherKey) return { text: "호흡 맞춤", cls: "watch" };
+        return { text: "좋은 조합", cls: "" };
+      }
+
+      function renderTypeDetail(otherKey) {
+        const panel = document.getElementById("type-detail-panel");
+        if (!otherKey || !RESULTS[otherKey]) {
+          panel.classList.remove("open");
+          selectedTypeKey = null;
+          return;
+        }
+        selectedTypeKey = otherKey;
+        const t = RESULTS[otherKey];
+        const compat = getCompatLabel(currentResultKey, otherKey);
+        document.getElementById("td-name").textContent = `${t.name} (${t.badge})`;
+        document.getElementById("td-one").textContent = t.one;
+        document.getElementById("td-court").innerHTML = buildCourtSVG(t.courtDots);
+        document.getElementById("td-meta").innerHTML = `<strong>나와의 궁합</strong> ${compat.text}<br /><strong>대표 찰떡 파트너</strong> ${t.bestName}`;
+        panel.classList.add("open");
+        document.querySelectorAll(".type-card").forEach((el) => {
+          el.classList.toggle("is-selected", el.dataset.key === otherKey);
+        });
+      }
+
+      function renderAllTypesGrid(selfKey) {
+        const grid = document.getElementById("types-grid");
+        grid.innerHTML = "";
+        const m = MATCH_MAP[selfKey] || { best: [], watch: "" };
+        const ordered = [
+          selfKey,
+          ...m.best,
+          ...TYPE_ORDER.filter((k) => k !== selfKey && !m.best.includes(k))
+        ];
+
+        ordered.forEach((k) => {
+          const item = RESULTS[k];
+          const compat = getCompatLabel(selfKey, k);
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "type-card" + (k === selfKey ? " is-self" : "");
+          btn.dataset.key = k;
+          btn.innerHTML = `
+            <div class="type-card-top">
+              <span class="type-chip ${compat.cls}">${compat.text}</span>
+              <span class="type-card-code">${item.code}</span>
+            </div>
+            <div class="type-card-name">${item.name}</div>
+            <div class="type-card-badge">${item.badge}</div>
+          `;
+          btn.addEventListener("click", () => {
+            if (selectedTypeKey === k) {
+              renderTypeDetail(null);
+              btn.classList.remove("is-selected");
+            } else {
+              renderTypeDetail(k);
+            }
+          });
+          grid.appendChild(btn);
+        });
+
+        // Pre-open the #1 best partner so the user sees compatibility immediately
+        if (m.best[0]) {
+          renderTypeDetail(m.best[0]);
+        } else {
+          renderTypeDetail(null);
+        }
+      }
+
+      document.getElementById("td-close").addEventListener("click", () => {
+        renderTypeDetail(null);
+        document.querySelectorAll(".type-card").forEach((el) => el.classList.remove("is-selected"));
+      });
+
       function renderResult() {
         const key = pickResultKey();
         const r = RESULTS[key];
+        currentResultKey = key;
         currentResult = r;
 
         document.getElementById("r-badge").textContent = r.badge;
@@ -1198,6 +1520,7 @@
         document.getElementById("r-sample-meta").textContent = r.sample.meta;
         document.getElementById("r-sample-bio").textContent = r.sample.bio;
 
+        renderAllTypesGrid(key);
         showScreen(screenResult);
       }
 
